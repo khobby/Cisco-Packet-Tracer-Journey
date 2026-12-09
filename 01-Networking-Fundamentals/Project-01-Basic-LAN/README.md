@@ -39,7 +39,7 @@ Ping test from PC1 to PC0:
 
 `ping 192.168.10.10`
 
-## Network Testing and Results
+## Results
 
 Connectivity testing was performed between PC0 and PC1 using the ICMP ping command.
 
@@ -86,6 +86,10 @@ This project provided practical experience in designing, configuring and testing
 - LAN Networking
 - ICMP
 
+  ## Project Status
+Completed.
+
+
 ## Author
 
-ISAAC NII OTTO QUARCHEY
+Isaac Nii Otto Quarchey
