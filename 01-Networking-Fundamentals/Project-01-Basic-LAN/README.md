@@ -27,7 +27,7 @@ Cisco Packet Tracer.
 | Device | IP Address | Subnet Mask |
 |---|---|---|
 | PC0 | 192.168.10.10 | 255.255.255.0 |
-| PC1 | 192.168.1.51 | 255.255.255.0 |
+| PC1 | 192.168.10.51 | 255.255.255.0 |
 
 ## Connectivity Testing
 
@@ -88,4 +88,4 @@ This project provided practical experience in designing, configuring and testing
 
 ## Author
 
-Cisco Packet Tracer Learning Journey
+ISAAC NII OTTO QUARCHEY
