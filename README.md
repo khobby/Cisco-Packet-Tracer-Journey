@@ -15,8 +15,8 @@ with Cisco Packet Tracer.
 
 | Stage | Focus | Status |
 |---|---|---|
-| 01 | Networking fundamentals and basic LANs | In progress |
-| 02 | Basic network configuration | Planned |
+| 01 | Networking fundamentals and basic LANs | Completed |
+| 02 | Basic network configuration | In progress |
 | 03 | Intermediate networking: VLANs, trunking and routing | Planned |
 | 04 | Advanced networking and security fundamentals | Planned |
 | 05 | Real-world network design scenarios | Planned |
