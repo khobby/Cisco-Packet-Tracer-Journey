@@ -38,6 +38,36 @@ The network consists of two Cisco 2960 switches interconnected to provide commun
 6. Tested communication between devices using the ping command.
 
 ## Testing and Verification
+## Connectivity Testing
+
+Ping test from PC0 to PC2:
+
+`ping 192.168.10.12`
+
+Ping test from PC3 to PC1:
+
+`ping 192.168.10.11`
+
+## Results
+
+Connectivity testing was performed between PC0 and PC2 & PC3 and PC1 using the ICMP ping command.
+
+**Test 1: PC0 to PC2**
+
+```bash
+ping 192.168.10.12
+```
+
+Result: Successful.
+
+**Test 2: PC1 to PC0**
+
+```bash
+ping 192.168.10.11
+```
+
+Result: Successful.
+
 Connectivity was tested using the Command Prompt on the PCs.
 
 The ping tests confirmed successful communication between devices connected to different switches.
